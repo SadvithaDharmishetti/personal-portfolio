@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume Builder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="myresume.css">
+</head>
+<body>
+    <header class="navbar">
+        <a class="brand" href="index.html" aria-label="Back to portfolio homepage">
+            <img src="web logo.jpg" alt="Portfolio logo" class="brand-logo">
+            <span>CraftedByYourName</span>
+        </a>
+
+        <p class="navbar-slogan">Create a polished resume with live preview and PDF download.</p>
+
+        <nav class="nav-links" aria-label="Resume navigation">
+            <a href="index.html">Home</a>
+            <a href="#resumeFormSection">Resume Builder</a>
+            <button id="downloadResumeTop" class="nav-button" type="button">Download PDF</button>
+        </nav>
+    </header>
+
+    <main class="resume-page">
+        <section class="resume-hero">
+            <div class="resume-hero-card">
+                <p class="section-label">My Resume</p>
+                <h1>Choose a template, fill your details, and download your resume as a PDF.</h1>
+                <p>
+                    This page keeps your resume details temporarily in your browser, updates the preview
+                    instantly, and lets you switch between professional, modern, minimal, and creative templates.
+                </p>
+                <div class="hero-actions">
+                    <a href="#resumeFormSection" class="primary-link">Start Building</a>
+                    <button id="downloadResumeHero" class="secondary-button" type="button">Download Resume</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="progress-section">
+            <div class="progress-header">
+                <p class="section-label">Progress</p>
+                <span id="progressText">0% completed</span>
+            </div>
+            <div class="progress-track">
+                <div id="progressBar" class="progress-bar"></div>
+            </div>
+        </section>
+
+        <section class="template-section">
+            <p class="section-label">Templates</p>
+            <h2>Select your resume style</h2>
+            <div class="template-grid">
+                <label class="template-card">
+                    <input type="radio" name="template" value="professional" checked>
+                    <span class="template-badge">Professional</span>
+                    <strong>Balanced structure with clear sections</strong>
+                    <p>Best for job applications and internships.</p>
+                </label>
+
+                <label class="template-card">
+                    <input type="radio" name="template" value="modern">
+                    <span class="template-badge">Modern</span>
+                    <strong>Sharp side panel with elegant highlights</strong>
+                    <p>Best for recent graduates and designers.</p>
+                </label>
+
+                <label class="template-card">
+                    <input type="radio" name="template" value="minimal">
+                    <span class="template-badge">Minimal</span>
+                    <strong>Simple layout with subtle typography</strong>
+                    <p>Best for clean, ATS-friendly resumes.</p>
+                </label>
+
+                <label class="template-card">
+                    <input type="radio" name="template" value="creative">
+                    <span class="template-badge">Creative</span>
+                    <strong>Bold presentation with strong visual blocks</strong>
+                    <p>Best for portfolios and creative roles.</p>
+                </label>
+            </div>
+        </section>
+
+        <section id="resumeFormSection" class="resume-builder-layout">
+            <form id="resumeForm" class="resume-form">
+                <section class="form-card">
+                    <p class="section-label">Personal</p>
+                    <h2>Basic information</h2>
+                    <div class="form-grid">
+                        <label class="input-group">
+                            <span>Full Name</span>
+                            <input type="text" id="fullName" name="fullName" placeholder="Enter your full name">
+                        </label>
+                        <label class="input-group">
+                            <span>Email</span>
+                            <input type="email" id="email" name="email" placeholder="Enter your email">
+                        </label>
+                        <label class="input-group">
+                            <span>Phone Number</span>
+                            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                        </label>
+                        <label class="input-group">
+                            <span>Address</span>
+                            <input type="text" id="address" name="address" placeholder="Enter your address">
+                        </label>
+                        <label class="input-group">
+                            <span>LinkedIn</span>
+                            <input type="url" id="linkedin" name="linkedin" placeholder="LinkedIn profile URL">
+                        </label>
+                        <label class="input-group">
+                            <span>GitHub</span>
+                            <input type="url" id="github" name="github" placeholder="GitHub profile URL">
+                        </label>
+                        <label class="input-group full-span">
+                            <span>Portfolio Link</span>
+                            <input type="url" id="portfolio" name="portfolio" placeholder="Portfolio website URL">
+                        </label>
+                    </div>
+                </section>
+
+                <section class="form-card">
+                    <p class="section-label">Summary</p>
+                    <h2>Career objective</h2>
+                    <label class="input-group">
+                        <span>Career Objective / Summary</span>
+                        <textarea id="summary" name="summary" rows="5" placeholder="Write a short professional summary"></textarea>
+                    </label>
+                </section>
+
+                <section class="form-card">
+                    <div class="section-toolbar">
+                        <div>
+                            <p class="section-label">Education</p>
+                            <h2>Education details</h2>
+                        </div>
+                        <button type="button" class="small-button" data-add-section="education">Add Education</button>
+                    </div>
+                    <div id="educationContainer" class="dynamic-stack"></div>
+                </section>
+
+                <section class="form-card">
+                    <p class="section-label">Skills</p>
+                    <h2>Skill highlights</h2>
+                    <div class="form-grid">
+                        <label class="input-group">
+                            <span>Technical Skills</span>
+                            <textarea id="technicalSkills" name="technicalSkills" rows="4" placeholder="HTML, CSS, JavaScript, SQL, Java..."></textarea>
+                        </label>
+                        <label class="input-group">
+                            <span>Soft Skills</span>
+                            <textarea id="softSkills" name="softSkills" rows="4" placeholder="Communication, teamwork, leadership..."></textarea>
+                        </label>
+                    </div>
+                </section>
+
+                <section class="form-card">
+                    <div class="section-toolbar">
+                        <div>
+                            <p class="section-label">Projects</p>
+                            <h2>Project experience</h2>
+                        </div>
+                        <button type="button" class="small-button" data-add-section="projects">Add Project</button>
+                    </div>
+                    <div id="projectsContainer" class="dynamic-stack"></div>
+                </section>
+
+                <section class="form-card">
+                    <div class="section-toolbar">
+                        <div>
+                            <p class="section-label">Experience</p>
+                            <h2>Work and internships</h2>
+                        </div>
+                        <button type="button" class="small-button" data-add-section="experience">Add Experience</button>
+                    </div>
+                    <div id="experienceContainer" class="dynamic-stack"></div>
+                </section>
+
+                <section class="form-card">
+                    <p class="section-label">Certificates</p>
+                    <h2>Recognition and growth</h2>
+                    <div class="form-grid">
+                        <label class="input-group">
+                            <span>Certifications</span>
+                            <textarea id="certifications" name="certifications" rows="4" placeholder="Certification name, provider, year"></textarea>
+                        </label>
+                        <label class="input-group">
+                            <span>Achievements</span>
+                            <textarea id="achievements" name="achievements" rows="4" placeholder="Awards, recognitions, accomplishments"></textarea>
+                        </label>
+                        <label class="input-group full-span">
+                            <span>Hobbies / Interests</span>
+                            <textarea id="hobbies" name="resumeHobbies" rows="4" placeholder="Reading, music, sketching, sports..."></textarea>
+                        </label>
+                    </div>
+                </section>
+            </form>
+
+            <aside class="preview-panel">
+                <div class="preview-toolbar">
+                    <p class="section-label">Live Preview</p>
+                    <button id="downloadResumePreview" class="nav-button" type="button">Download PDF</button>
+                </div>
+
+                <div id="resumePreview" class="resume-preview template-professional">
+                    <div class="resume-preview-inner">
+                        <header class="resume-header">
+                            <h1 id="previewFullName">Your Name</h1>
+                            <p id="previewHeadline">Career objective will appear here.</p>
+                            <div id="previewContact" class="preview-contact"></div>
+                        </header>
+
+                        <section class="preview-section">
+                            <h2>Professional Summary</h2>
+                            <p id="previewSummary">Fill in the form to see your summary here.</p>
+                        </section>
+
+                        <section class="preview-section">
+                            <h2>Education</h2>
+                            <div id="previewEducation" class="preview-list"></div>
+                        </section>
+
+                        <section class="preview-columns">
+                            <div class="preview-section">
+                                <h2>Technical Skills</h2>
+                                <p id="previewTechnicalSkills">Add your technical skills.</p>
+                            </div>
+                            <div class="preview-section">
+                                <h2>Soft Skills</h2>
+                                <p id="previewSoftSkills">Add your soft skills.</p>
+                            </div>
+                        </section>
+
+                        <section class="preview-section">
+                            <h2>Projects</h2>
+                            <div id="previewProjects" class="preview-list"></div>
+                        </section>
+
+                        <section class="preview-section">
+                            <h2>Work Experience</h2>
+                            <div id="previewExperience" class="preview-list"></div>
+                        </section>
+
+                        <section class="preview-columns">
+                            <div class="preview-section">
+                                <h2>Certifications</h2>
+                                <p id="previewCertifications">Add certifications.</p>
+                            </div>
+                            <div class="preview-section">
+                                <h2>Achievements</h2>
+                                <p id="previewAchievements">Add achievements.</p>
+                            </div>
+                        </section>
+
+                        <section class="preview-section">
+                            <h2>Hobbies / Interests</h2>
+                            <p id="previewHobbies">Add hobbies and interests.</p>
+                        </section>
+                    </div>
+                </div>
+            </aside>
+        </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="myresume.js"></script>
+</body>
+</html>

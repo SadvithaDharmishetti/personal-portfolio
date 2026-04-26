@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CraftedByYourName</title>
+    <meta
+        name="description"
+        content="Minimal portfolio experience with featured work, skills, experience, and a clean contact flow."
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap"
+        rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header" id="top">
+        <div class="header-shell">
+            <button class="brand" id="brandButton" type="button" aria-label="Go to top of website">
+                <img src="web logo.jpg" alt="Portfolio logo" class="brand-logo">
+                <span id="brandText">CraftedByYourName</span>
+            </button>
+
+            <button
+                class="nav-toggle"
+                id="navToggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="siteNav"
+                aria-label="Toggle navigation"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+                <a href="myresume.html">Resume</a>
+            </nav>
+
+            <div class="header-actions">
+                <button id="themeToggle" class="icon-button" type="button" aria-label="Toggle dark mode">
+                    <span class="theme-icon theme-icon-sun" aria-hidden="true">Light</span>
+                    <span class="theme-icon theme-icon-moon" aria-hidden="true">Dark</span>
+                </button>
+                <button id="loginAccessBtn" class="button button-ghost" type="button">Login</button>
+                <button id="signInBtn" class="button button-primary" type="button">Sign Up</button>
+                <button id="profileAccessBtn" class="button button-ghost hidden" type="button">My Profile</button>
+                <button id="logoutBtn" class="button button-secondary hidden" type="button">Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero section">
+            <div class="hero-shell">
+                <div class="hero-copy reveal-on-scroll">
+                    <p class="section-kicker">Portfolio</p>
+                    <h1>Designing thoughtful digital experiences with a calm, modern edge.</h1>
+                    <p class="hero-text">
+                        This portfolio now presents work, skills, experience, and a polished contact flow
+                        while keeping the original account and profile features intact behind a cleaner interface.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="button button-primary">View Projects</a>
+                        <a href="#contact" class="button button-ghost">Contact Me</a>
+                        <button id="heroLoginBtn" class="button button-ghost" type="button">Login</button>
+                        <button id="heroSignInBtn" class="button button-ghost" type="button">Create Account</button>
+                    </div>
+                    <div class="hero-metrics">
+                        <article>
+                            <strong>4+</strong>
+                            <span>Featured builds</span>
+                        </article>
+                        <article>
+                            <strong>3</strong>
+                            <span>Core skill tracks</span>
+                        </article>
+                        <article>
+                            <strong>100%</strong>
+                            <span>Responsive layout</span>
+                        </article>
+                    </div>
+                </div>
+
+                <aside class="hero-panel reveal-on-scroll">
+                    <p class="panel-label">Currently focused on</p>
+                    <ul class="focus-list">
+                        <li>Building fast, human-centered interfaces</li>
+                        <li>Turning complex workflows into clean product experiences</li>
+                        <li>Shipping maintainable frontend and backend systems</li>
+                    </ul>
+                    <div id="accountStatus" class="account-status">
+                        <p class="panel-label">Account access</p>
+                        <h3 id="accountStatusTitle">Create an account or log back in.</h3>
+                        <p id="accountStatusText">
+                            Your saved profile and resume tools stay available whenever you sign in again.
+                        </p>
+                    </div>
+                    <div class="availability-card">
+                        <span class="availability-dot" aria-hidden="true"></span>
+                        Open to internships, freelance work, and collaborative product projects.
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="content-shell">
+                <div class="section-heading reveal-on-scroll">
+                    <p class="section-kicker">About Me</p>
+                    <h2>Minimal by taste, practical by training.</h2>
+                    <p>
+                        I enjoy creating clean digital products that balance visual polish with
+                        performance, accessibility, and code that stays easy to extend over time.
+                    </p>
+                </div>
+
+                <div class="about-grid">
+                    <article class="panel reveal-on-scroll">
+                        <h3>Short Intro</h3>
+                        <p>
+                            I like working across interface design, frontend engineering, and the small
+                            implementation details that make a site feel intentional rather than crowded.
+                        </p>
+                    </article>
+                    <article class="panel reveal-on-scroll">
+                        <h3>Strengths</h3>
+                        <p>
+                            Responsive layouts, component thinking, accessible forms, clean JavaScript,
+                            and a steady focus on readability and user comfort.
+                        </p>
+                    </article>
+                    <article class="panel reveal-on-scroll">
+                        <h3>Approach</h3>
+                        <p>
+                            Start simple, design for clarity, then layer motion and detail only where it
+                            improves the experience.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section section-soft">
+            <div class="content-shell">
+                <div class="section-heading reveal-on-scroll">
+                    <p class="section-kicker">Projects</p>
+                    <h2>Selected work with a focus on utility and presentation.</h2>
+                    <p>
+                        A small set of project cards gives the portfolio a stronger professional story and
+                        makes the page more useful for recruiters or collaborators.
+                    </p>
+                </div>
+
+                <div class="project-grid">
+                    <article class="project-card reveal-on-scroll">
+                        <div class="project-card-top">
+                            <p class="project-type">Portfolio System</p>
+                            <h3>Personal Portfolio</h3>
+                        </div>
+                        <p>
+                            A polished personal site with authentication, profile storage, resume tooling,
+                            theme switching, and modern content sections.
+                        </p>
+                        <p class="tech-stack">HTML, CSS, JavaScript, Node.js, PostgreSQL</p>
+                        <div class="project-links">
+                            <a href="#top">Live Section</a>
+                            <a href="myresume.html">Resume Builder</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal-on-scroll">
+                        <div class="project-card-top">
+                            <p class="project-type">Frontend</p>
+                            <h3>Responsive Interface Design</h3>
+                        </div>
+                        <p>
+                            Layout systems built mobile-first with careful spacing, restrained motion,
+                            and accessible navigation patterns.
+                        </p>
+                        <p class="tech-stack">Responsive CSS, Semantic HTML, Motion Design</p>
+                        <div class="project-links">
+                            <a href="#skills">See Skills</a>
+                            <a href="#contact">Discuss Project</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal-on-scroll">
+                        <div class="project-card-top">
+                            <p class="project-type">Backend</p>
+                            <h3>User Data Workflows</h3>
+                        </div>
+                        <p>
+                            Local APIs for account creation, login, profile persistence, and resume data
+                            management using a lightweight server structure.
+                        </p>
+                        <p class="tech-stack">REST APIs, Validation, PostgreSQL, Node.js</p>
+                        <div class="project-links">
+                            <a href="#experience">View Experience</a>
+                            <a href="#contact">Request Details</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <div class="content-shell">
+                <div class="section-heading reveal-on-scroll">
+                    <p class="section-kicker">Skills</p>
+                    <h2>Organized by the way I usually work.</h2>
+                    <p>
+                        The categories below keep things readable and quickly communicate breadth without
+                        turning the page into a long checklist.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+                    <article class="skill-card reveal-on-scroll">
+                        <h3>Frontend</h3>
+                        <ul class="tag-list">
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>Responsive Design</li>
+                            <li>JavaScript</li>
+                            <li>UI Animation</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card reveal-on-scroll">
+                        <h3>Backend</h3>
+                        <ul class="tag-list">
+                            <li>Node.js</li>
+                            <li>REST APIs</li>
+                            <li>PostgreSQL</li>
+                            <li>Form Validation</li>
+                            <li>Data Persistence</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card reveal-on-scroll">
+                        <h3>Tools</h3>
+                        <ul class="tag-list">
+                            <li>Git</li>
+                            <li>VS Code</li>
+                            <li>Figma</li>
+                            <li>Chrome DevTools</li>
+                            <li>Performance Tuning</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section section-soft">
+            <div class="content-shell">
+                <div class="section-heading reveal-on-scroll">
+                    <p class="section-kicker">Experience</p>
+                    <h2>A simple timeline for how the work is growing.</h2>
+                    <p>
+                        This section adds more professional context and breaks up the page with a clean,
+                        scannable rhythm.
+                    </p>
+                </div>
+
+                <div class="timeline">
+                    <article class="timeline-item reveal-on-scroll">
+                        <span class="timeline-year">2026</span>
+                        <div class="timeline-card">
+                            <h3>Portfolio Modernization</h3>
+                            <p>
+                                Reworked the existing portfolio into a multi-section professional website
+                                with theme support, structured content, refined spacing, and improved responsiveness.
+                            </p>
+                        </div>
+                    </article>
+                    <article class="timeline-item reveal-on-scroll">
+                        <span class="timeline-year">2025</span>
+                        <div class="timeline-card">
+                            <h3>Interactive Resume Builder</h3>
+                            <p>
+                                Built a companion resume experience with persistent user data, making the
+                                portfolio more than a static presentation page.
+                            </p>
+                        </div>
+                    </article>
+                    <article class="timeline-item reveal-on-scroll">
+                        <span class="timeline-year">Ongoing</span>
+                        <div class="timeline-card">
+                            <h3>Product and Web Practice</h3>
+                            <p>
+                                Continuing to develop skills across frontend craft, structured backend logic,
+                                and interface systems that feel clear on both mobile and desktop.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="content-shell contact-layout">
+                <div class="section-heading reveal-on-scroll">
+                    <p class="section-kicker">Contact</p>
+                    <h2>Let’s build something clear, useful, and well-crafted.</h2>
+                    <p>
+                        The contact form validates input on the page and pairs with direct social links
+                        for faster follow-up.
+                    </p>
+
+                    <div class="social-links">
+                        <a href="mailto:sadvithachikki@gmail.com">Email</a>
+                        <a href="https://www.linkedin.com/in/sadvitha-dharmishetti-17729928b" target="_blank" rel="noreferrer">LinkedIn</a>
+                        <a href="https://github.com/SadvithaDharmishetti" target="_blank" rel="noreferrer">GitHub</a>
+                    </div>
+                </div>
+
+                <form id="contactForm" class="contact-form panel reveal-on-scroll" novalidate>
+                    <label class="input-group">
+                        <span>Name</span>
+                        <input type="text" id="contactName" name="name" placeholder="Your name" required>
+                    </label>
+                    <label class="input-group">
+                        <span>Email</span>
+                        <input type="email" id="contactEmail" name="email" placeholder="you@example.com" required>
+                    </label>
+                    <label class="input-group">
+                        <span>Message</span>
+                        <textarea
+                            id="contactMessage"
+                            name="message"
+                            rows="5"
+                            placeholder="Tell me a little about your project or opportunity."
+                            required
+                        ></textarea>
+                    </label>
+                    <p id="contactFormMessage" class="form-message" aria-live="polite"></p>
+                    <button type="submit" class="button button-primary button-block">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="profile-experience" class="section hidden">
+            <div class="content-shell profile-shell">
+                <div class="section-heading reveal-on-scroll profile-intro">
+                    <p class="section-kicker">Your Story</p>
+                    <h2>Save the details that make this profile feel like your own.</h2>
+                    <p>
+                        The original account flow is still here. Once signed in, you can save your personal
+                        profile details and view them as a clean response grid below.
+                    </p>
+                </div>
+
+                <form id="profileDetailsForm" class="profile-form">
+                    <article class="question-card reveal-on-scroll">
+                        <span class="question-step">01</span>
+                        <label class="input-group">
+                            <span>Birthday</span>
+                            <input type="date" id="birthday" required>
+                        </label>
+                    </article>
+
+                    <article class="question-card reveal-on-scroll">
+                        <span class="question-step">02</span>
+                        <label class="input-group">
+                            <span>Age</span>
+                            <input type="number" id="age" min="1" placeholder="Enter your age" required>
+                        </label>
+                    </article>
+
+                    <article class="question-card reveal-on-scroll">
+                        <span class="question-step">03</span>
+                        <label class="input-group">
+                            <span>Interests</span>
+                            <textarea id="interests" rows="4" placeholder="What are your interests?" required></textarea>
+                        </label>
+                    </article>
+
+                    <article class="question-card reveal-on-scroll">
+                        <span class="question-step">04</span>
+                        <label class="input-group">
+                            <span>Hobbies</span>
+                            <textarea id="hobbies" rows="4" placeholder="What are your hobbies?" required></textarea>
+                        </label>
+                    </article>
+
+                    <article class="question-card reveal-on-scroll">
+                        <span class="question-step">05</span>
+                        <label class="input-group">
+                            <span>Strengths</span>
+                            <textarea id="strengths" rows="4" placeholder="What are your strengths?" required></textarea>
+                        </label>
+                    </article>
+
+                    <article class="question-card reveal-on-scroll">
+                        <span class="question-step">06</span>
+                        <label class="input-group">
+                            <span>Weaknesses</span>
+                            <textarea id="weaknesses" rows="4" placeholder="What are your weaknesses?" required></textarea>
+                        </label>
+                    </article>
+
+                    <article class="question-card reveal-on-scroll">
+                        <span class="question-step">07</span>
+                        <label class="input-group">
+                            <span>What are you doing now?</span>
+                            <textarea id="currentWork" rows="4" placeholder="What are you doing currently?" required></textarea>
+                        </label>
+                    </article>
+
+                    <article class="question-card reveal-on-scroll">
+                        <span class="question-step">08</span>
+                        <label class="input-group">
+                            <span>What do you want to become?</span>
+                            <textarea id="futureGoal" rows="4" placeholder="What do you want to become?" required></textarea>
+                        </label>
+                    </article>
+
+                    <p id="profileMessage" class="form-message profile-message" aria-live="polite"></p>
+                    <button type="submit" class="button button-primary profile-submit">Save My Story</button>
+                </form>
+
+                <section id="profileResponses" class="profile-responses hidden reveal-on-scroll">
+                    <div class="section-heading">
+                        <p class="section-kicker">Saved Profile</p>
+                        <h2>Your answers, arranged as a clear personal profile.</h2>
+                    </div>
+                    <div id="responseGrid" class="response-grid"></div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <div id="authModal" class="modal" aria-hidden="true">
+        <div class="modal-content">
+            <button class="close-button" id="closeModalBtn" type="button" aria-label="Close sign in form">
+                &times;
+            </button>
+            <div id="signupIntro" class="modal-intro">
+                <p class="section-kicker">Sign In Page</p>
+                <h2>Create your personal portfolio account</h2>
+            </div>
+
+            <form id="registrationForm" novalidate>
+                <div class="form-grid">
+                    <label class="input-group">
+                        <span>Full Name</span>
+                        <input type="text" id="fullName" placeholder="Enter your full name" required>
+                    </label>
+
+                    <label class="input-group">
+                        <span>Username</span>
+                        <input type="text" id="username" placeholder="Create your username" required>
+                    </label>
+
+                    <label class="input-group">
+                        <span>Email Address</span>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </label>
+
+                    <label class="input-group">
+                        <span>Phone Number</span>
+                        <input type="tel" id="phone" placeholder="Enter your phone number" required>
+                    </label>
+
+                    <label class="input-group">
+                        <span>Create Password</span>
+                        <input type="password" id="password" placeholder="Create password" required>
+                    </label>
+
+                    <label class="input-group">
+                        <span>Confirm Password</span>
+                        <input type="password" id="confirmPassword" placeholder="Re-enter password" required>
+                    </label>
+                </div>
+
+                <div class="captcha-box">
+                    <div class="captcha-row">
+                        <div>
+                            <p class="captcha-label">Captcha</p>
+                            <strong id="captchaText" class="captcha-text"></strong>
+                        </div>
+                        <button id="refreshCaptchaBtn" class="button button-ghost button-small" type="button">Refresh</button>
+                    </div>
+
+                    <label class="input-group captcha-input">
+                        <span>Enter Captcha</span>
+                        <input type="text" id="captchaInput" placeholder="Type the captcha shown above" required>
+                    </label>
+                </div>
+
+                <p id="formMessage" class="form-message" aria-live="polite"></p>
+
+                <button type="submit" class="button button-primary button-block">Create Portfolio Account</button>
+
+                <div class="login-row">
+                    <span>Already have an account?</span>
+                    <button type="button" id="loginBtn" class="button-inline">Login</button>
+                </div>
+            </form>
+
+            <form id="loginForm" class="login-form" novalidate>
+                <p class="section-kicker">Login</p>
+                <h2>Enter your account details</h2>
+
+                <div class="form-grid compact-grid">
+                    <label class="input-group">
+                        <span>Username</span>
+                        <input type="text" id="loginUsername" placeholder="Enter your username" required>
+                    </label>
+
+                    <label class="input-group">
+                        <span>Password</span>
+                        <input type="password" id="loginPassword" placeholder="Enter your password" required>
+                    </label>
+                </div>
+
+                <p id="loginMessage" class="form-message" aria-live="polite"></p>
+
+                <button type="submit" class="button button-primary button-block">Login to Website</button>
+                <button type="button" id="backToSignupBtn" class="button button-ghost button-block">Back to Sign Up</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="laughOverlay" class="laugh-overlay" aria-hidden="true"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
